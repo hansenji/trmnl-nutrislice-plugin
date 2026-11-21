@@ -2,44 +2,44 @@
   "school_name": "Oak Leaf",
   "days": [
     {
-      "date": "2026-11-16",
+      "date": "2026-11-23",
       "main_1": "Cheese Pizza, fresh",
       "sides_1": "Hawaiian Pizza, Pepperoni Pizza, fresh, Veggie Pizza, fresh",
-      "main_2": "Cheese Quesadilla",
-      "sides_2": "Tater Tots",
-      "sides": "Beans, Broccoli Florets, Carrots, Fresh Fruit, Pineapple, Milk, SideKicks Frozen Fruit Cups"
+      "main_2": "Deli Ham",
+      "sides_2": "Deli Turkey, Cheez-it Cracker, String Cheese",
+      "sides": "Beans, Carrots, Celery Sticks, Fresh Fruit, Strawberry Cup, Milk, Chocolate Bear Graham"
     },
     {
-      "date": "2026-11-17",
-      "main_1": "Taco Sticks",
-      "sides_1": "Beans, Tortilla Chips",
-      "main_2": "Chicken Smackers",
+      "date": "2026-11-24",
+      "main_1": "Macaroni and Cheese",
+      "sides_1": "",
+      "main_2": "Chicken Nugget Bites",
       "sides_2": "Crinkle Fries",
-      "sides": "Carrots, Fresh Fruit, Peach Cup, Milk, Tricky Butter Cookie"
+      "sides": "Side Salad, Tomato Slices, Fresh Fruit, Mandarin Oranges, Milk, Rice Krispie Square"
     },
     {
-      "date": "2026-11-18",
-      "main_1": "Cinnamon Glazed French Toast Sticks",
-      "sides_1": "Sausage Patty, Tater Tots",
-      "main_2": "Teriyaki Beef Strips",
-      "sides_2": "Brown Rice, Steamed Broccoli",
-      "sides": "Celery Sticks, Fresh Fruit, Pears, Milk, 100% Juice"
-    },
-    {
-      "date": "2026-11-19",
-      "main_1": "Turkey Roast",
+      "date": "2026-11-25",
+      "main_1": "No Lunch",
       "sides_1": "",
       "main_2": "",
       "sides_2": "",
-      "sides": "Mashed Potatoes, Mashed Sweet Potatoes, Chicken Gravy, homemade, Stuffing, Cranberry Sauce, Homemade Roll, Corn, Fresh Fruit, Milk, Pumpkin Pie"
+      "sides": ""
     },
     {
-      "date": "2026-11-20",
-      "main_1": "Chicken Sandwich",
-      "sides_1": "Curly Fries",
-      "main_2": "White Bean Chicken Chili",
-      "sides_2": "Cornbread",
-      "sides": "Side Salad, Tomato Slices, Fresh Fruit, Mandarin Oranges, Milk, Blueberries w/topping"
+      "date": "2026-11-26",
+      "main_1": "No Lunch",
+      "sides_1": "",
+      "main_2": "",
+      "sides_2": "",
+      "sides": ""
+    },
+    {
+      "date": "2026-11-27",
+      "main_1": "No Lunch",
+      "sides_1": "",
+      "main_2": "",
+      "sides_2": "",
+      "sides": ""
     }
   ]
 }
