@@ -2,44 +2,44 @@
   "school_name": "Oak Leaf",
   "days": [
     {
-      "date": "2026-11-30",
+      "date": "2026-12-07",
       "main_1": "Cheese Pizza, fresh",
       "sides_1": "Hawaiian Pizza, Pepperoni Pizza, fresh, Veggie Pizza, fresh",
-      "main_2": "Soft Pretzel",
-      "sides_2": "Cheese Sauce",
-      "sides": "Beans, Spinach, Carrots, Fresh Fruit, Applesauce, Milk, SideKicks Frozen Fruit Cups"
+      "main_2": "Cheese Quesadilla",
+      "sides_2": "Tater Tots",
+      "sides": "String Cheese, Beans, Carrots, Fresh Fruit, Pineapple, Milk, Vanilla Dinosaur Graham Cracker"
     },
     {
-      "date": "2026-12-01",
-      "main_1": "Cheese Pizza Ripper",
-      "sides_1": "Pepperoni Pizza Ripper, Vanilla Yogurt",
-      "main_2": "Chicken Alfredo",
+      "date": "2026-12-08",
+      "main_1": "Traveling Tacos",
+      "sides_1": "",
+      "main_2": "Mini Cheese Calzones",
+      "sides_2": "Mini Pepperoni Calzones, Tater Tots",
+      "sides": "Side Salad, Tomato Slices, Fresh Fruit, Dried Cranberries, Milk, Jello"
+    },
+    {
+      "date": "2026-12-09",
+      "main_1": "Pancake Griddle Sandwich",
+      "sides_1": "Waffle Griddle Sandwich, Tater Tots",
+      "main_2": "Spaghetti with Ground Beef",
       "sides_2": "Homemade Breadstick",
-      "sides": "Side Salad, Tomato Slices, Fresh Fruit, Tropical Fruit, Canned, Milk, Snickerdoodle Cookie"
+      "sides": "Side Salad, Tomato Slices, Fresh Fruit, Pears, Milk, 100% Juice"
     },
     {
-      "date": "2026-12-02",
-      "main_1": "Pancake Chicken Sausage Stick",
-      "sides_1": "Cherry Vanilla Yogurt, Strawberry Banana Yogurt",
-      "main_2": "Pigs in a Blanket",
-      "sides_2": "",
-      "sides": "Tater Tots, Cucumber Slices, Fresh Fruit, Pears, Milk, 100% Juice"
-    },
-    {
-      "date": "2026-12-03",
-      "main_1": "Soft Shell Taco",
-      "sides_1": "Hard Shell Taco, Beans",
-      "main_2": "Fish Nuggets",
-      "sides_2": "Curly Fries",
-      "sides": "Steamed Carrots, Fresh Fruit, Strawberry Cup, Milk, Chocolate and Vanilla Pudding"
-    },
-    {
-      "date": "2026-12-04",
-      "main_1": "Flatbread Taco",
-      "sides_1": "Corn",
-      "main_2": "Mini Corn Dogs",
+      "date": "2026-12-10",
+      "main_1": "Popcorn Chicken Bowl",
+      "sides_1": "Corn, Homemade Roll",
+      "main_2": "Hamburger",
       "sides_2": "Crinkle Fries",
-      "sides": "Carrots, Fresh Fruit, Mandarin Oranges, Milk, Blueberries w/topping"
+      "sides": "Steamed Broccoli, Fresh Fruit, Peach Cup, Milk, Magic Milk Straw, Snickerdoodle Cookie"
+    },
+    {
+      "date": "2026-12-11",
+      "main_1": "Hot Ham & Cheese Sandwich",
+      "sides_1": "Crinkle Fries",
+      "main_2": "Macaroni and Cheese",
+      "sides_2": "Green Beans",
+      "sides": "Cucumber Slices, Fresh Fruit, Applesauce, Milk, Yogurt Fruit Cup"
     }
   ]
 }
