@@ -3,4 +3,3 @@ node_modules/
 *.zip
 .env
 raw.json
-package-lock.json
