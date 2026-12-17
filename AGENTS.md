@@ -14,7 +14,7 @@ cp .env.example .env         # set NUTRISLICE_DISTRICT, NUTRISLICE_SCHOOL_ID, op
 node scratch/test_runner.js  # call api/menu.js with a mock req/res against the live Nutrislice API
 ```
 
-`scratch/` is currently untracked, so the runner may be missing from a fresh clone. It only loads `.env` and calls the exported `(req, res)` handler.
+The runner loads `.env`, calls the exported `(req, res)` handler with an empty query, and prints the status and payload. It makes no assertions, so check the output by eye.
 
 ## Architecture
 
