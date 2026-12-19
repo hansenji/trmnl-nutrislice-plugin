@@ -2,44 +2,44 @@
   "school_name": "Oak Leaf",
   "days": [
     {
-      "date": "2026-12-14",
-      "main_1": "Cheese Pizza, fresh",
-      "sides_1": "Hawaiian Pizza, Pepperoni Pizza, fresh, Veggie Pizza, fresh",
-      "main_2": "Grilled Cheese Sandwich",
-      "sides_2": "Waffle Fries",
-      "sides": "Beans, Broccoli Florets, Celery Sticks, Fresh Fruit, Tropical Fruit, Canned, Milk, Mookie Crackers"
+      "date": "2026-12-21",
+      "main_1": "No Lunch",
+      "sides_1": "",
+      "main_2": "",
+      "sides_2": "",
+      "sides": ""
     },
     {
-      "date": "2026-12-15",
-      "main_1": "Lasagna",
-      "sides_1": "Homemade Breadstick",
-      "main_2": "Chicken Wrap",
-      "sides_2": "Curly Fries",
-      "sides": "Side Salad, Tomato Slices, Fresh Fruit, Mixed Berry Cup, Milk, White Cake"
+      "date": "2026-12-22",
+      "main_1": "No Lunch",
+      "sides_1": "",
+      "main_2": "",
+      "sides_2": "",
+      "sides": ""
     },
     {
-      "date": "2026-12-16",
-      "main_1": "Pancakes",
-      "sides_1": "Sausage Patty, Tater Tots",
-      "main_2": "Soft Shell Taco",
-      "sides_2": "Hard Shell Taco, Beans",
-      "sides": "Carrots, Fresh Fruit, Peaches, Milk, 100% Juice"
+      "date": "2026-12-23",
+      "main_1": "No Lunch",
+      "sides_1": "",
+      "main_2": "",
+      "sides_2": "",
+      "sides": ""
     },
     {
-      "date": "2026-12-17",
-      "main_1": "Totchos",
-      "sides_1": "Taco Meat, Fiesta Rice",
-      "main_2": "Ravioli in Tomato Meat Sauce",
-      "sides_2": "Homemade Roll",
-      "sides": "Carrots, Corn, Fresh Fruit, Strawberry Cup, Milk, Chocolate and Vanilla Pudding"
+      "date": "2026-12-24",
+      "main_1": "No Lunch",
+      "sides_1": "",
+      "main_2": "",
+      "sides_2": "",
+      "sides": ""
     },
     {
-      "date": "2026-12-18",
-      "main_1": "Jordan Sub Sandwich",
-      "sides_1": "Shoestring Fries",
-      "main_2": "Mandarin Orange Chicken",
-      "sides_2": "Brown Rice, Steamed Broccoli",
-      "sides": "Cucumber Slices, Fresh Fruit, Mandarin Oranges, Milk, Blueberries w/topping"
+      "date": "2026-12-25",
+      "main_1": "No Lunch",
+      "sides_1": "",
+      "main_2": "",
+      "sides_2": "",
+      "sides": ""
     }
   ]
 }
